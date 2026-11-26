@@ -1,0 +1,100 @@
+{{- define "main" }}
+{{- $p := site.Params.profile }}
+<article class="about">
+  <header class="about-hero">
+    <img src="{{ $p.avatar | relURL }}" alt="Gustavo Borges" width="148" height="148">
+    <div>
+      <h1>Gustavo Borges</h1>
+      <p class="role">{{ .Params.role }}</p>
+      <div class="home-cta">
+        <a class="btn btn-primary" href="{{ $p.linkedin }}" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
+        <a class="btn" href="{{ $p.github }}" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a class="btn" href="{{ $p.youtube }}" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <h2>Hi</h2>
+    <div class="lead post-content">{{ .Content }}</div>
+  </section>
+
+  <section>
+    <h2>What I write about</h2>
+    <div class="about-grid">
+      {{- $topics := slice
+          (dict "c" "Data Guard" "t" "High availability" "d" "Data Guard, Broker switchover and failover, reinstate, apply lag and GDS.")
+          (dict "c" "Performance & Tuning" "t" "Performance tuning" "d" "Parsing, bind variables, histograms, cardinality, TKPROF and DRCP.")
+          (dict "c" "Backup & Recovery" "t" "Backup and recovery" "d" "RMAN from the basics to point-in-time recovery and backups to OCI.")
+          (dict "c" "Storage & ASM" "t" "Exadata and storage" "d" "ASM diskgroups, bigfile limits and storage cell maintenance.")
+          (dict "c" "AI" "t" "AI and databases" "d" "Oracle 26ai, Select AI Agent, MCP and securing agents with database access.")
+          (dict "c" "PostgreSQL" "t" "PostgreSQL labs" "d" "Replication, Patroni HA, monitoring, tuning and CI/CD for migrations.")
+      }}
+      {{- range $topics }}
+      {{- $name := .c }}
+      {{- $term := false }}
+      {{- range site.Taxonomies.categories }}{{ if eq .Page.Title $name }}{{ $term = .Page }}{{ end }}{{ end }}
+      {{- if $term }}
+      <a class="about-card internal" href="{{ $term.RelPermalink }}">
+        <h3>{{ .t }}</h3>
+        <p>{{ .d }}</p>
+      </a>
+      {{- else }}
+      {{- warnf "about.html: category %q not found" .c }}
+      {{- end }}
+      {{- end }}
+    </div>
+  </section>
+
+  <section>
+    <h2>Credentials</h2>
+    <ul class="about-creds">
+      <li><a href="{{ $p.ace }}" target="_blank" rel="noopener noreferrer">Oracle ACE Associate ↗</a></li>
+      <li>Oracle Certified Professional (OCP)</li>
+      <li>AWS Certified</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Open source</h2>
+    <div class="about-grid">
+      {{- $repos := slice
+          (dict "r" "gb-oracle-skills" "d" "Oracle knowledge structured for AI agents: real-world DBA standards, performance mindset and production safety.")
+          (dict "r" "oracle-performance-tuning-labs" "d" "Progressive hands-on labs for Oracle performance tuning.")
+          (dict "r" "select-ai-rag-gemini-adb" "d" "Oracle Select AI with RAG using Google Gemini on Autonomous Database.")
+          (dict "r" "Data-Guard-Apply-Lag-Monitor" "d" "Shell script to watch Data Guard apply lag in real time on RAC and Exadata.")
+          (dict "r" "oracle-asm-diskgroup-usage-report" "d" "ASM diskgroup usage report for FRA/RECO capacity on Exadata and ExaCC.")
+          (dict "r" "oracle-password-expiration-check" "d" "Report of Oracle users with expired or soon-to-expire passwords.")
+      }}
+      {{- range $repos }}
+      <a class="about-card" href="{{ $p.github }}/{{ .r }}" target="_blank" rel="noopener noreferrer">
+        <h3>{{ .r }}</h3>
+        <p>{{ .d }}</p>
+      </a>
+      {{- end }}
+    </div>
+  </section>
+
+  {{- with site.Taxonomies.series }}
+  <section>
+    <h2>Series</h2>
+    <div class="about-grid">
+      {{- range .ByCount }}
+      <a class="about-card internal" href="{{ .Page.RelPermalink }}">
+        <h3>{{ .Page.Title }}</h3>
+        <p>{{ .Count }} parts, in order.</p>
+      </a>
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+
+  <div class="about-contact">
+    <p>Questions about a post, an Oracle problem, or work? The fastest way to reach me is LinkedIn.</p>
+    <div class="home-cta">
+      <a class="btn btn-primary" href="{{ $p.linkedin }}" target="_blank" rel="noopener noreferrer">Message me on LinkedIn ↗</a>
+      <a class="btn" href="{{ "posts/" | relURL }}">Read the blog</a>
+    </div>
+  </div>
+</article>
+{{- end }}

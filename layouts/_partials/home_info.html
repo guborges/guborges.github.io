@@ -1,0 +1,29 @@
+{{- /* Override of PaperMod home_info: bio, calls to action and topic chips built from real categories. */ -}}
+{{- with site.Params.homeInfoParams }}
+<article class="first-entry home-info">
+    <header class="entry-header">
+        <h1>{{ .Title | markdownify }}</h1>
+    </header>
+    <div class="entry-content md-content">
+        {{ $opts := dict "display" "block" }}
+        {{ .Content | $.Page.RenderString $opts }}
+    </div>
+    <div class="home-cta">
+        <a class="btn btn-primary" href="{{ "about/" | relURL }}">About me</a>
+        {{- with site.Params.profile.linkedin }}
+        <a class="btn" href="{{ . }}" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
+        {{- end }}
+    </div>
+    {{- with site.Taxonomies.categories }}
+    <nav class="topics" aria-label="Topics">
+        {{- range first 7 .ByCount }}
+        <a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}<span class="count">{{ .Count }}</span></a>
+        {{- end }}
+        <a class="all" href="{{ "categories/" | relURL }}">All topics →</a>
+    </nav>
+    {{- end }}
+    <footer class="entry-footer">
+        {{ partial "social_icons.html" (dict "align" site.Params.homeInfoParams.AlignSocialIconsTo) }}
+    </footer>
+</article>
+{{- end -}}

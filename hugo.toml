@@ -7,6 +7,13 @@ enableRobotsTXT = true
 enableEmoji = true
 enableInlineShortcodes = true
 removePathAccents = true
+# keep term names exactly as written (DBA, MCP, SQLcl) instead of title-casing them
+capitalizeListTitles = false
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+  series = "series"
 
 [pagination]
   pagerSize = 13
@@ -17,7 +24,7 @@ removePathAccents = true
 
 [params]
   env = "production"
-  description = "Technical articles on Oracle, PostgreSQL, MySQL, performance tuning, high availability and database infrastructure."
+  description = "Oracle DBA blog by Gustavo Borges: Data Guard, Exadata, performance tuning, backup and recovery, AI agents on Oracle, plus PostgreSQL and MySQL labs."
   author = "Gustavo Borges"
   defaultTheme = "dark"
   ShowReadingTime = true
@@ -25,32 +32,32 @@ removePathAccents = true
   ShowBreadCrumbs = true
   ShowCodeCopyButtons = true
   ShowPostNavLinks = true
-  ShowWordCount = true
+  ShowWordCount = false
   ShowToc = true
   TocOpen = false
   ShowRssButtonInSectionTermList = true
   UseHugoToc = true
+  # single-author blog: the byline on every card/post is noise
+  hideAuthor = true
 
   [params.homeInfoParams]
     Title = "Gustavo Borges"
-    Content = """
-Oracle ACE Associate · OCP · AWS Certified. Specialist in mission-critical databases, from Exadata, RAC, Data Guard, RMAN and ASM to performance tuning, with hands-on experience across PostgreSQL and MySQL. Technical articles, hands-on labs and real-world database administration solutions.
+    Content = "Oracle DBA and Oracle ACE Associate. I write about running mission-critical Oracle databases: Exadata, RAC, Data Guard, RMAN, ASM and performance tuning, plus PostgreSQL and MySQL labs and what AI agents change for DBAs."
 
-<style>
-.topics{margin:1.6rem 0 .2rem;font-size:.95rem;color:var(--secondary)}
-.topics a{color:var(--secondary);text-decoration:none;border-bottom:1px solid transparent;transition:color .15s ease,border-color .15s ease}
-.topics a:hover{color:var(--primary);border-bottom-color:var(--primary)}
-.topics .sep{opacity:.3;margin:0 .6rem}
-</style>
-<nav class="topics"><a href="/categories/oracle-dba/">Oracle DBA</a><span class="sep">·</span><a href="/categories/data-guard/">Data Guard</a><span class="sep">·</span><a href="/categories/performance--tuning/">Performance</a><span class="sep">·</span><a href="/categories/backup--recovery/">Backup &amp; Recovery</a><span class="sep">·</span><a href="/categories/postgresql/">PostgreSQL</a><span class="sep">·</span><a href="/categories/oracle-26ai/">Oracle 26ai</a><span class="sep">·</span><a href="/categories/cloud/">Cloud</a><span class="sep">·</span><a href="/categories/">All →</a></nav>
-"""
+  # used by the home intro and the About page
+  [params.profile]
+    linkedin = "https://www.linkedin.com/in/gustavobevangelista/"
+    github = "https://github.com/guborges"
+    youtube = "https://www.youtube.com/@DBAGustavoBorges"
+    ace = "https://apexadb.oracle.com/ords/ace/profile/dbagustavoborges"
+    avatar = "/gustavo-borges.png"
 
+  [[params.socialIcons]]
+    name = "linkedin"
+    url = "https://www.linkedin.com/in/gustavobevangelista/"
   [[params.socialIcons]]
     name = "github"
     url = "https://github.com/guborges"
-  [[params.socialIcons]]
-    name = "linkedin"
-    url = "https://www.linkedin.com/in/gustavoborges/"
   [[params.socialIcons]]
     name = "youtube"
     url = "https://www.youtube.com/@DBAGustavoBorges"
@@ -84,25 +91,30 @@ Oracle ACE Associate · OCP · AWS Certified. Specialist in mission-critical dat
   url = "/posts/"
   weight = 10
 [[menu.main]]
-  identifier = "archives"
-  name = "Archive"
-  url = "/archives/"
+  identifier = "series"
+  name = "Series"
+  url = "/series/"
   weight = 20
 [[menu.main]]
   identifier = "categories"
-  name = "Categories"
+  name = "Topics"
   url = "/categories/"
   weight = 30
 [[menu.main]]
-  identifier = "tags"
-  name = "Tags"
-  url = "/tags/"
+  identifier = "archives"
+  name = "Archive"
+  url = "/archives/"
   weight = 40
 [[menu.main]]
   identifier = "search"
   name = "Search"
   url = "/search/"
   weight = 50
+[[menu.main]]
+  identifier = "about"
+  name = "About"
+  url = "/about/"
+  weight = 60
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]

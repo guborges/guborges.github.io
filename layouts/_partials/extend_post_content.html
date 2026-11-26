@@ -1,0 +1,18 @@
+{{- /* Series box at the end of a post: lists every published part in order. */ -}}
+{{- with .GetTerms "series" }}
+{{- range . }}
+{{- $term := . }}
+{{- $parts := sort $term.Pages "Params.seriesOrder" }}
+<aside class="series-box" aria-label="Series">
+    <p class="series-label">Series</p>
+    <p class="series-title"><a href="{{ $term.RelPermalink }}">{{ $term.Title }}</a></p>
+    <ol>
+        {{- range $parts }}
+        <li{{ if eq .RelPermalink $.RelPermalink }} class="current" aria-current="page"{{ end }}>
+            {{- if eq .RelPermalink $.RelPermalink }}{{ .Title }}{{ else }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end -}}
+        </li>
+        {{- end }}
+    </ol>
+</aside>
+{{- end }}
+{{- end }}
