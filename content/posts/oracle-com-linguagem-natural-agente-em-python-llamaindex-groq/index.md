@@ -2,7 +2,7 @@
 title: "Oracle com linguagem natural: agente em Python (LlamaIndex + Groq)"
 date: 2025-10-13T08:31:51-03:00
 draft: false
-categories: ["IA", "Oracle DBA"]
+categories: ["AI"]
 cover:
   image: "post_ia_linguagem-e1760353856737.png"
 ---

@@ -2,8 +2,10 @@
 title: "Projeto 2/10 – Monitoramento do PostgreSQL com Prometheus, Postgres Exporter e Grafana (automação local via Ansible)"
 date: 2025-11-28T08:26:08-03:00
 draft: false
-categories: ["PostgreSQL", "Scripts & Automação"]
-tags: ["Postgre SQL", "Projetos"]
+categories: ["PostgreSQL", "Scripts & Automation"]
+series: ["PostgreSQL Labs"]
+seriesOrder: 2
+tags: ["PostgreSQL"]
 cover:
   image: "projeto2.png"
 ---

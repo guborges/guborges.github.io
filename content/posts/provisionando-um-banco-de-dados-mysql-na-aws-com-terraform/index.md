@@ -2,7 +2,7 @@
 title: "Provisionando um banco de dados MySQL na AWS com Terraform"
 date: 2025-11-03T07:00:00-03:00
 draft: false
-categories: ["Cloud", "MySQL", "Scripts & Automação"]
+categories: ["Cloud", "MySQL", "Scripts & Automation"]
 tags: ["Cloud", "MySQL"]
 cover:
   image: "terraform_mysql.png"

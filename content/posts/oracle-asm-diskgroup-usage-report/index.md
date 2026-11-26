@@ -2,8 +2,8 @@
 title: "ORACLE – ASM Diskgroup Usage Report"
 date: 2026-01-05T07:00:00-03:00
 draft: false
-categories: ["ASM & Storage", "Oracle DBA", "Scripts & Automação"]
-tags: ["Oracle", "Script Oracle"]
+categories: ["Storage & ASM", "Scripts & Automation"]
+tags: ["Oracle", "Scripts"]
 cover:
   image: "asmenchendo.png"
 ---

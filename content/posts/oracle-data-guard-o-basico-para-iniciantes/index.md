@@ -2,7 +2,7 @@
 title: "Data Guard - O básico para Iniciantes"
 date: 2025-10-04T10:55:51-03:00
 draft: false
-categories: ["Data Guard", "Oracle DBA"]
+categories: ["Data Guard"]
 tags: ["Oracle"]
 cover:
   image: "ChatGPT-Image-Oct-6-2025-10_37_57-AM.png"

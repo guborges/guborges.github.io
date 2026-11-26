@@ -2,7 +2,9 @@
 title: "Data Guard Broker: FAILOVER na prática"
 date: 2025-12-23T17:33:19-03:00
 draft: false
-categories: ["Data Guard", "Oracle DBA"]
+categories: ["Data Guard"]
+series: ["Data Guard Broker in Practice"]
+seriesOrder: 3
 tags: ["Data Guard", "Oracle"]
 cover:
   image: "failover.png"

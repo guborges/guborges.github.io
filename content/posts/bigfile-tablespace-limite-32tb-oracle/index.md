@@ -2,7 +2,7 @@
 title: "Bigfile tablespace no teto de 32 TB: o que fazer quando não dá mais para crescer"
 date: 2026-10-19T07:00:00-03:00
 draft: false
-categories: ["Oracle DBA"]
+categories: ["Storage & ASM"]
 tags: ["Oracle", "Bigfile Tablespace", "Storage", "Partitioning", "DBA"]
 summary: "Bigfile com bloco de 8K para em ~32 TB e não aceita segundo datafile. Como monitorar o teto e liberar espaço movendo segmentos online."
 cover:

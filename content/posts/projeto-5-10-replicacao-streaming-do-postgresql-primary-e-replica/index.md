@@ -2,8 +2,10 @@
 title: "Projeto 5/10 – Replicação Streaming do PostgreSQL (Primary e Replica)"
 date: 2026-01-07T07:00:00-03:00
 draft: false
-categories: ["PostgreSQL", "Replicação", "Scripts & Automação"]
-tags: ["Postgre SQL", "Projetos"]
+categories: ["PostgreSQL", "Replication", "Scripts & Automation"]
+series: ["PostgreSQL Labs"]
+seriesOrder: 5
+tags: ["PostgreSQL"]
 cover:
   image: "projeto5_ge.png"
 ---

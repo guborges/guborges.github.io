@@ -2,8 +2,8 @@
 title: "Edition-Based Redefinition: upgrade de aplicação sem downtime no Oracle"
 date: 2026-06-16T17:56:24-03:00
 draft: false
-categories: ["Oracle DBA", "Patching & Upgrades"]
-tags: ["dba", "EBR", "Oracle", "Zero Downtime"]
+categories: ["Patching & Migration"]
+tags: ["DBA", "EBR", "Oracle", "Zero Downtime"]
 summary: "Como usar EBR no Oracle para trocar PL/SQL, views e estrutura de tabela sem derrubar a aplicacao, com os riscos reais."
 cover:
   image: "Gemini_Generated_Image_m4ww7fm4ww7fm4ww.png"

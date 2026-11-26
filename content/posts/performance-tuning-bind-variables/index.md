@@ -2,7 +2,7 @@
 title: "Performance Tuning : Bind Variables"
 date: 2025-10-07T17:43:12-03:00
 draft: false
-categories: ["Oracle DBA", "Performance & Tuning"]
+categories: ["Performance & Tuning"]
 tags: ["Oracle"]
 cover:
   image: "ChatGPT-Image-Oct-7-2025-05_42_47-PM.png"

@@ -2,7 +2,7 @@
 title: "Oracle Data Guard além da replicação: como realmente proteger dados, garantir continuidade e operar sem sustos"
 date: 2025-10-20T07:50:00-03:00
 draft: false
-categories: ["Data Guard", "Oracle DBA"]
+categories: ["Data Guard"]
 tags: ["Oracle"]
 cover:
   image: "dg_2.png"

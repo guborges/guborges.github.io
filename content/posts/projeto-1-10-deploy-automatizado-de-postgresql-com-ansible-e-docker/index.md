@@ -2,8 +2,10 @@
 title: "Projeto 1/10 – Deploy automatizado de PostgreSQL com Ansible e Docker"
 date: 2025-11-22T13:57:39-03:00
 draft: false
-categories: ["PostgreSQL", "Scripts & Automação"]
-tags: ["Postgre SQL", "Projetos"]
+categories: ["PostgreSQL", "Scripts & Automation"]
+series: ["PostgreSQL Labs"]
+seriesOrder: 1
+tags: ["PostgreSQL"]
 cover:
   image: "A_vibrant_digital_illustration.png"
 ---

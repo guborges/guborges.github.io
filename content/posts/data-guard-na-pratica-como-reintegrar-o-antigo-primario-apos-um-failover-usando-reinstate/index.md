@@ -2,7 +2,9 @@
 title: "Data Guard na prática: como reintegrar o antigo primário após um FAILOVER usando REINSTATE"
 date: 2025-12-23T17:37:07-03:00
 draft: false
-categories: ["Data Guard", "Oracle DBA"]
+categories: ["Data Guard"]
+series: ["Data Guard Broker in Practice"]
+seriesOrder: 4
 tags: ["Data Guard", "Oracle"]
 cover:
   image: "reinstatedg.png"

@@ -2,8 +2,8 @@
 title: "Your AI agent is a database user. Treat it like one"
 date: 2026-11-13T08:00:00-03:00
 draft: false
-categories: ["Oracle DBA"]
-tags: ["oracle", "dba", "security", "ai agents", "mcp", "sqlcl"]
+categories: ["Security", "AI"]
+tags: ["Oracle", "DBA", "Security", "AI Agents", "MCP", "SQLcl"]
 summary: "Prompt injection, over-scoped tokens and agents as attackers. What actually limits an AI agent with database access, on Oracle and beyond."
 description: "Prompt injection, over-scoped tokens and agents as attackers. What actually limits an AI agent with database access, on Oracle and beyond."
 cover:

@@ -2,7 +2,7 @@
 title: "Como instalar o Oracle AI Database 26ai no Oracle Linux 9.7"
 date: 2026-01-28T08:38:36-03:00
 draft: false
-categories: ["Oracle 26Ai", "Oracle DBA"]
+categories: ["Oracle 26ai"]
 tags: ["26ai", "Oracle"]
 cover:
   image: "oracle26ai.png"

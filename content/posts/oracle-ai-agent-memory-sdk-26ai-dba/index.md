@@ -2,8 +2,8 @@
 title: "Oracle AI Agent Memory SDK no 26ai: o que muda para o DBA"
 date: 2026-05-01T20:14:25-03:00
 draft: false
-categories: ["IA", "Oracle 26Ai"]
-tags: ["26ai", "agent memory", "ai agents", "dba", "governance", "Oracle"]
+categories: ["AI", "Oracle 26ai"]
+tags: ["26ai", "Agent Memory", "AI Agents", "DBA", "Governance", "Oracle"]
 summary: "Oracle Agent Memory 26.4 transforma o banco em sistema de registro para agentes de IA. Saiba o que muda para o DBA: schema, governança, ciclo de vida e riscos."
 cover:
   image: "memoria.png"

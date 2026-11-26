@@ -2,8 +2,8 @@
 title: "Attackers log in, they don't break in: Oracle database controls after the latest breaches"
 date: 2026-11-13T07:00:00-03:00
 draft: false
-categories: ["Oracle DBA"]
-tags: ["oracle", "dba", "security", "unified auditing", "least privilege", "tde", "19c"]
+categories: ["Security"]
+tags: ["Oracle", "DBA", "Security", "Unified Auditing", "Least Privilege", "TDE", "19c"]
 summary: "Recent breaches started with default passwords and leaked credentials. Five Oracle 19c controls that limit what a stolen credential can do."
 description: "Recent breaches started with default passwords and leaked credentials. Five Oracle 19c controls that limit what a stolen credential can do."
 cover:

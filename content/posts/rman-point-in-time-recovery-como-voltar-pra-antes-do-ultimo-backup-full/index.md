@@ -2,7 +2,7 @@
 title: "RMAN Point-in-Time Recovery: como voltar pra antes do último backup full"
 date: 2026-04-20T06:46:14-03:00
 draft: false
-categories: ["Backup & Recovery", "Oracle DBA"]
+categories: ["Backup & Recovery"]
 tags: ["Oracle", "RMAN"]
 cover:
   image: "devoltaparafuturo.png"

@@ -2,8 +2,8 @@
 title: "Replicação com REPMGR"
 date: 2025-10-04T13:00:29-03:00
 draft: false
-categories: ["PostgreSQL", "Replicação"]
-tags: ["Postgre SQL"]
+categories: ["PostgreSQL", "Replication"]
+tags: ["PostgreSQL"]
 cover:
   image: "ChatGPT-Image-Oct-6-2025-10_53_18-AM.png"
 ---

@@ -2,8 +2,10 @@
 title: "Projeto 8/10 – Pipeline CI/CD para migrações de banco com Flyway e GitHub Actions"
 date: 2026-03-23T07:14:33-03:00
 draft: false
-categories: ["Linux & Infra", "PostgreSQL", "Scripts & Automação"]
-tags: ["Postgre SQL", "Projetos"]
+categories: ["Linux & Infra", "PostgreSQL", "Scripts & Automation"]
+series: ["PostgreSQL Labs"]
+seriesOrder: 8
+tags: ["PostgreSQL"]
 cover:
   image: "projeto8.png"
 ---

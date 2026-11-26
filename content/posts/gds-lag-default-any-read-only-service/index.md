@@ -2,8 +2,8 @@
 title: "Your GDS read-only service has no staleness limit by default"
 date: 2026-11-10T10:00:00-03:00
 draft: false
-categories: ["Oracle DBA"]
-tags: ["oracle", "dba", "gds", "global data services", "active data guard", "data guard"]
+categories: ["Data Guard"]
+tags: ["Oracle", "DBA", "GDS", "Global Data Services", "Active Data Guard", "Data Guard"]
 summary: "GDS global services default to -lag ANY. What that means for a standby read-only service and how to set a real limit."
 description: "GDS global services default to -lag ANY. What that means for a standby read-only service and how to set a real limit."
 cover:

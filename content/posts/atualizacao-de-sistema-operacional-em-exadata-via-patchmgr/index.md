@@ -2,8 +2,8 @@
 title: "Atualização de Sistema Operacional em Exadata via patchmgr"
 date: 2026-02-09T07:00:00-03:00
 draft: false
-categories: ["Oracle DBA", "Patching & Upgrades"]
-tags: ["Oracle", "Script Oracle"]
+categories: ["Patching & Migration"]
+tags: ["Oracle", "Scripts"]
 cover:
   image: "exadatasoupdate.png"
 ---

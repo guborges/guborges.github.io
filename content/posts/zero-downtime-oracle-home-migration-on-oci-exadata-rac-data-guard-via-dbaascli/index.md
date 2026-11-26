@@ -2,8 +2,8 @@
 title: "Zero-Downtime Oracle Home Migration on OCI Exadata RAC + Data Guard via DBAASCLI"
 date: 2025-12-23T17:34:07-03:00
 draft: false
-categories: ["Cloud", "Oracle DBA", "Patching & Upgrades"]
-tags: ["Cloud", "Oracle", "Projetos"]
+categories: ["Cloud", "Patching & Migration"]
+tags: ["Cloud", "Oracle"]
 cover:
   image: "dbhomedbaascli.png"
 ---

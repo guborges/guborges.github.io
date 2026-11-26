@@ -2,7 +2,9 @@
 title: "Data Guard Broker: SWITCHOVER na prática"
 date: 2025-12-23T17:32:51-03:00
 draft: false
-categories: ["Data Guard", "Oracle DBA"]
+categories: ["Data Guard"]
+series: ["Data Guard Broker in Practice"]
+seriesOrder: 2
 tags: ["Data Guard", "Oracle"]
 cover:
   image: "switchover2.png"

@@ -2,8 +2,10 @@
 title: "Projeto 6/10 – Montando um cluster PostgreSQL HA com Patroni, etcd e HAProxy em Docker"
 date: 2026-01-26T07:00:00-03:00
 draft: false
-categories: ["PostgreSQL", "Replicação", "Scripts & Automação"]
-tags: ["Postgre SQL", "Projetos"]
+categories: ["PostgreSQL", "Replication", "Scripts & Automation"]
+series: ["PostgreSQL Labs"]
+seriesOrder: 6
+tags: ["PostgreSQL"]
 cover:
   image: "projeto6_2.png"
 ---

@@ -3,7 +3,7 @@ title: "Backup e Restore com PG_DUMP e PG_RESTORE"
 date: 2025-10-06T11:36:53-03:00
 draft: false
 categories: ["Backup & Recovery", "PostgreSQL"]
-tags: ["Postgre SQL"]
+tags: ["PostgreSQL"]
 cover:
   image: "ChatGPT-Image-Oct-6-2025-11_34_39-AM.png"
 ---

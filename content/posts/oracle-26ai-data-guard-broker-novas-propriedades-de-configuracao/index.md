@@ -2,7 +2,7 @@
 title: "Oracle 26ai Data Guard Broker: Novas Propriedades de Configuração"
 date: 2026-02-02T07:00:00-03:00
 draft: false
-categories: ["Data Guard", "Oracle 26Ai"]
+categories: ["Data Guard", "Oracle 26ai"]
 tags: ["Data Guard", "Oracle"]
 cover:
   image: "brokerconfig.png"

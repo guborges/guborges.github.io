@@ -2,7 +2,7 @@
 title: "DB Home 19.27 falhando no ExaCC por ausência de Software Image no ACFS"
 date: 2026-01-12T07:00:00-03:00
 draft: false
-categories: ["Oracle DBA", "Scripts & Automação"]
+categories: ["Patching & Migration"]
 cover:
   image: "dbhomeerror.png"
 ---

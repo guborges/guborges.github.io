@@ -2,8 +2,8 @@
 title: "ORACLE – Password Expiration Check"
 date: 2025-12-15T07:00:00-03:00
 draft: false
-categories: ["Oracle DBA", "Scripts & Automação", "Segurança"]
-tags: ["Oracle", "Script Oracle"]
+categories: ["Scripts & Automation", "Security"]
+tags: ["Oracle", "Scripts"]
 cover:
   image: "passex.png"
 ---

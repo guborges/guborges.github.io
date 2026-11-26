@@ -2,8 +2,8 @@
 title: "Exploring SQL Improvements in Oracle AI Database 26ai with Interactive FreeSQL Examples"
 date: 2026-03-09T07:00:00-03:00
 draft: false
-categories: ["Oracle 26Ai", "Oracle DBA", "SQL & PL/SQL"]
-tags: ["26ai", "Oracle", "Script Oracle"]
+categories: ["Oracle 26ai", "SQL"]
+tags: ["26ai", "Oracle", "Scripts"]
 cover:
   image: "freesql.png"
 ---

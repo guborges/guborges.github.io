@@ -2,7 +2,7 @@
 title: "Designing a Low-Latency Data Guard Architecture: SYNC vs ASYNC Trade-offs"
 date: 2026-02-13T08:57:37-03:00
 draft: true
-categories: ["Uncategorized"]
+categories: ["Data Guard"]
 ---
 
 ## Resumo executivo

@@ -2,7 +2,7 @@
 title: "Trocar PMEM em storage cell Exadata sem derrubar o banco"
 date: 2026-07-20T05:56:53-03:00
 draft: false
-categories: ["ASM & Storage", "Oracle DBA"]
+categories: ["Storage & ASM"]
 tags: ["ASM", "Exadata", "Oracle", "PMEM"]
 summary: "Como substituir um módulo PMEM em predictive failure num storage cell Exadata mantendo os bancos disponíveis via redundância ASM."
 cover:

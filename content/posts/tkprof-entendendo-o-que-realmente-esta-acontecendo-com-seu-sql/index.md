@@ -2,7 +2,7 @@
 title: "TKPROF – Entendendo o que realmente está acontecendo com seu SQL"
 date: 2025-10-06T11:46:53-03:00
 draft: false
-categories: ["Oracle DBA", "Performance & Tuning"]
+categories: ["Performance & Tuning"]
 tags: ["Oracle"]
 cover:
   image: "tkprof.png"

@@ -2,8 +2,10 @@
 title: "Projeto 7/10 – Capacity Planning de PostgreSQL com Prometheus, Exporters e cAdvisor"
 date: 2026-02-16T07:00:00-03:00
 draft: false
-categories: ["Linux & Infra", "PostgreSQL", "Scripts & Automação"]
-tags: ["Postgre SQL", "Projetos"]
+categories: ["Linux & Infra", "PostgreSQL", "Scripts & Automation"]
+series: ["PostgreSQL Labs"]
+seriesOrder: 7
+tags: ["PostgreSQL"]
 cover:
   image: "projeto7_3.png"
 ---

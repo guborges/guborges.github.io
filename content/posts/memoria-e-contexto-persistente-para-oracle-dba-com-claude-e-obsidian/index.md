@@ -2,8 +2,8 @@
 title: "Memória e contexto persistente para Oracle DBA com Claude e Obsidian"
 date: 2026-04-08T08:58:00-03:00
 draft: false
-categories: ["IA", "Oracle DBA"]
-tags: ["IA", "Oracle"]
+categories: ["AI"]
+tags: ["AI", "Oracle"]
 cover:
   image: "obsidian.png"
 ---

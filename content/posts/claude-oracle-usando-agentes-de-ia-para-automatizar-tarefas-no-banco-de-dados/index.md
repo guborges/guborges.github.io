@@ -2,8 +2,8 @@
 title: "Claude + Oracle: usando agentes de IA para automatizar tarefas no banco de dados"
 date: 2026-04-06T07:00:00-03:00
 draft: false
-categories: ["IA", "Oracle DBA"]
-tags: ["IA", "Oracle"]
+categories: ["AI"]
+tags: ["AI", "Oracle"]
 cover:
   image: "claudeaioracle.png"
 ---

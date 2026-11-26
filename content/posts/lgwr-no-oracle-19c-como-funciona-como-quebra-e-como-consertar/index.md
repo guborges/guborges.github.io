@@ -2,8 +2,8 @@
 title: "LGWR no Oracle 19c: como funciona, como quebra e como consertar"
 date: 2026-03-30T07:00:00-03:00
 draft: false
-categories: ["Oracle DBA", "SQL & PL/SQL"]
-tags: ["Oracle", "Script Oracle"]
+categories: ["Performance & Tuning"]
+tags: ["Oracle", "Scripts"]
 cover:
   image: "lgwr.png"
 ---

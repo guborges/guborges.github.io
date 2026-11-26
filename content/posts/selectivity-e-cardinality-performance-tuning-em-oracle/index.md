@@ -2,7 +2,7 @@
 title: "Selectivity e Cardinality: Performance Tuning em Oracle"
 date: 2025-10-07T17:58:04-03:00
 draft: false
-categories: ["Oracle DBA", "Performance & Tuning"]
+categories: ["Performance & Tuning"]
 tags: ["Oracle"]
 cover:
   image: "ChatGPT-Image-Oct-7-2025-05_49_31-PM.png"

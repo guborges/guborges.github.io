@@ -2,8 +2,8 @@
 title: "Clone de NON-CDB para PDB no Oracle 19c usando DBLINK"
 date: 2025-12-22T07:00:00-03:00
 draft: false
-categories: ["Oracle DBA", "Replicação"]
-tags: ["Oracle", "Script Oracle"]
+categories: ["Patching & Migration"]
+tags: ["Oracle", "Scripts"]
 cover:
   image: "clonedblink.png"
 ---

@@ -2,8 +2,8 @@
 title: "Health Check MySQL com envio automático por e-mail - sem instalar nada no servidor"
 date: 2026-03-16T07:00:00-03:00
 draft: false
-categories: ["MySQL", "Scripts & Automação"]
-tags: ["MySQL", "Script MySQL"]
+categories: ["MySQL", "Scripts & Automation"]
+tags: ["MySQL", "Scripts"]
 cover:
   image: "sendemail.png"
 ---

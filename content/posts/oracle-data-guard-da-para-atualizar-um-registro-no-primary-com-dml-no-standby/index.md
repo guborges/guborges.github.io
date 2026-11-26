@@ -2,7 +2,7 @@
 title: "Oracle Data Guard: dá para atualizar dados  no Primary com DML no Standby?"
 date: 2025-10-16T19:02:13-03:00
 draft: false
-categories: ["Data Guard", "Oracle DBA"]
+categories: ["Data Guard"]
 tags: ["Oracle"]
 cover:
   image: "dg.png"

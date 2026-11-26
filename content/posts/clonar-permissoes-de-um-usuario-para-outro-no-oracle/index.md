@@ -2,8 +2,8 @@
 title: "Clonar permissões de um usuário para outro no Oracle"
 date: 2025-10-23T08:00:54-03:00
 draft: false
-categories: ["Oracle DBA", "Scripts & Automação"]
-tags: ["Oracle", "Script Oracle"]
+categories: ["Security", "Scripts & Automation"]
+tags: ["Oracle", "Scripts"]
 cover:
   image: "postclone.png"
 ---

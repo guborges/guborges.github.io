@@ -2,8 +2,8 @@
 title: "Backup Oracle direto para Bucket OCI usando RMAN"
 date: 2025-11-24T07:00:00-03:00
 draft: false
-categories: ["Backup & Recovery", "Cloud", "Scripts & Automação"]
-tags: ["Cloud", "Oracle", "Script Oracle"]
+categories: ["Backup & Recovery", "Cloud", "Scripts & Automation"]
+tags: ["Cloud", "Oracle", "Scripts"]
 cover:
   image: "backup_oci.png"
 ---

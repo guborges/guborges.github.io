@@ -2,7 +2,7 @@
 title: "Atualizações com JOIN Direto no Oracle 26Ai"
 date: 2026-02-23T07:00:00-03:00
 draft: false
-categories: ["Oracle 26Ai", "SQL & PL/SQL"]
+categories: ["Oracle 26ai", "SQL"]
 tags: ["26ai", "Oracle"]
 cover:
   image: "joins.png"

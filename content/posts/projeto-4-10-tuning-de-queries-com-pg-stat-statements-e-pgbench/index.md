@@ -2,8 +2,10 @@
 title: "Projeto 4/10 – Tuning de Queries com pg_stat_statements e pgbench"
 date: 2025-12-18T07:00:00-03:00
 draft: false
-categories: ["Performance & Tuning", "PostgreSQL", "Scripts & Automação"]
-tags: ["Postgre SQL", "Projetos"]
+categories: ["Performance & Tuning", "PostgreSQL", "Scripts & Automation"]
+series: ["PostgreSQL Labs"]
+seriesOrder: 4
+tags: ["PostgreSQL"]
 cover:
   image: "projeto4_2.png"
 ---

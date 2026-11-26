@@ -2,8 +2,8 @@
 title: "Provisionando um Oracle Database em EC2 (AWS) com Terraform e Ansible"
 date: 2025-11-10T07:00:00-03:00
 draft: false
-categories: ["Cloud", "Oracle DBA", "Scripts & Automação"]
-tags: ["Cloud", "Oracle", "Script Oracle"]
+categories: ["Cloud", "Scripts & Automation"]
+tags: ["Cloud", "Oracle", "Scripts"]
 cover:
   image: "ansible_terraform_aws.png"
 ---

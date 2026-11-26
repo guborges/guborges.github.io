@@ -2,8 +2,8 @@
 title: "[SCRIPT] Labs - Oracle Performance Tuning"
 date: 2026-02-05T07:00:00-03:00
 draft: false
-categories: ["Oracle DBA", "Performance & Tuning", "Scripts & Automação"]
-tags: ["Oracle", "Script Oracle"]
+categories: ["Performance & Tuning", "Scripts & Automation"]
+tags: ["Oracle", "Scripts"]
 cover:
   image: "githublua.png"
 ---

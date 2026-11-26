@@ -2,8 +2,8 @@
 title: "DRCP no Oracle: o connection pool dentro do banco"
 date: 2026-08-14T10:11:38-03:00
 draft: false
-categories: ["Oracle DBA"]
-tags: ["dba", "Oracle"]
+categories: ["Performance & Tuning"]
+tags: ["DBA", "Oracle"]
 summary: "Configuração, monitoramento e troubleshooting do DRCP no Oracle 19c, com multi-pool e implicit connection pooling do 23ai."
 cover:
   image: "ChatGPT-Image-Aug-14-2026-10_11_11-AM.png"

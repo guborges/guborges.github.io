@@ -2,8 +2,8 @@
 title: "WAITING_FOR_HUMAN is not an approval gate: human-in-the-loop in Oracle Select AI Agent"
 date: 2026-11-04T18:26:00-03:00
 draft: false
-categories: ["IA", "Oracle 26Ai", "Oracle DBA"]
-tags: ["oracle", "dba", "agentic ai", "select ai agent", "plsql"]
+categories: ["AI", "Oracle 26ai"]
+tags: ["Oracle", "DBA", "Agentic AI", "Select AI Agent", "SQL"]
 summary: "Why enable_human_tool in Oracle Select AI Agent doesn't block write tools, and a propose/approve/apply PL/SQL pattern that does."
 description: "Why enable_human_tool in Oracle Select AI Agent doesn't block write tools, and a propose/approve/apply PL/SQL pattern that does."
 cover:

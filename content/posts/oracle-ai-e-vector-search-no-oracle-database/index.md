@@ -2,8 +2,8 @@
 title: "Oracle AI e Vector Search no Oracle Database"
 date: 2026-03-02T07:00:00-03:00
 draft: false
-categories: ["Oracle 26Ai", "Oracle DBA"]
-tags: ["26ai", "Oracle", "Script Oracle"]
+categories: ["Oracle 26ai"]
+tags: ["26ai", "Oracle", "Scripts"]
 cover:
   image: "vectorsearch.png"
 ---

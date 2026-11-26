@@ -2,8 +2,8 @@
 title: "Como montar um ambiente completo com Docker, PostgreSQL, Prometheus e Grafana"
 date: 2025-11-17T07:43:19-03:00
 draft: false
-categories: ["Linux & Infra", "PostgreSQL", "Scripts & Automação"]
-tags: ["Postgre SQL"]
+categories: ["Linux & Infra", "PostgreSQL", "Scripts & Automation"]
+tags: ["PostgreSQL"]
 cover:
   image: "docker-1.png"
 ---

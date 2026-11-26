@@ -2,7 +2,7 @@
 title: "RMAN - O básico para Iniciantes"
 date: 2025-10-04T11:37:50-03:00
 draft: false
-categories: ["Backup & Recovery", "Oracle DBA"]
+categories: ["Backup & Recovery"]
 tags: ["Oracle"]
 cover:
   image: "ChatGPT-Image-Oct-6-2025-10_46_31-AM.png"

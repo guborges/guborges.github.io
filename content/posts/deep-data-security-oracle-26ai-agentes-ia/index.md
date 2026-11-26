@@ -2,8 +2,8 @@
 title: "Deep Data Security no Oracle 26ai: o controle de acesso para agentes de IA"
 date: 2026-04-29T16:59:36-03:00
 draft: false
-categories: ["IA", "Oracle 26Ai", "Segurança"]
-tags: ["26ai", "IA", "Oracle"]
+categories: ["AI", "Oracle 26ai", "Security"]
+tags: ["26ai", "AI", "Oracle"]
 summary: "Deep Data Security em Oracle 26ai move o controle de autorização para o kernel do banco. Como começar agora com RAS enquanto a sintaxe declarativa não chega."
 cover:
   image: "security2.png"

@@ -2,8 +2,8 @@
 title: "Performance Tuning na prática: entendendo o Parsing no Oracle"
 date: 2025-10-27T07:00:00-03:00
 draft: false
-categories: ["Oracle DBA", "Performance & Tuning"]
-tags: ["Oracle", "Script Oracle"]
+categories: ["Performance & Tuning"]
+tags: ["Oracle", "Scripts"]
 cover:
   image: "performance.png"
 ---

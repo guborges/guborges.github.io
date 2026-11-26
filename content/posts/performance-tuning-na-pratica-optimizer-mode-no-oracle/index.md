@@ -2,7 +2,7 @@
 title: "Performance Tuning na prática - OPTIMIZER_MODE no Oracle"
 date: 2025-12-23T17:31:51-03:00
 draft: false
-categories: ["Oracle DBA", "Performance & Tuning"]
+categories: ["Performance & Tuning"]
 tags: ["Oracle"]
 cover:
   image: "optmizer.png"

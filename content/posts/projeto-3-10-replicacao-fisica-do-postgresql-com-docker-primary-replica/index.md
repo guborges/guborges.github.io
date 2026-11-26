@@ -2,8 +2,10 @@
 title: "Projeto 3/10 – Replicação Física do PostgreSQL com Docker (Primary --> Replica)"
 date: 2025-12-05T08:00:37-03:00
 draft: false
-categories: ["PostgreSQL", "Scripts & Automação"]
-tags: ["Postgre SQL", "Projetos"]
+categories: ["PostgreSQL", "Scripts & Automation"]
+series: ["PostgreSQL Labs"]
+seriesOrder: 3
+tags: ["PostgreSQL"]
 cover:
   image: "projeto3.png"
 ---

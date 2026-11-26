@@ -2,7 +2,7 @@
 title: "Backup via Standby – ORA-17629"
 date: 2025-12-08T07:05:00-03:00
 draft: false
-categories: ["Backup & Recovery", "Data Guard", "Oracle DBA"]
+categories: ["Backup & Recovery", "Data Guard"]
 tags: ["Oracle"]
 cover:
   image: "ORA-17629.png"

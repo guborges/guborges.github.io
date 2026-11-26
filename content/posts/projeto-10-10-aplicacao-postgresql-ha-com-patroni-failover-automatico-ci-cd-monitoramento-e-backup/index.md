@@ -2,8 +2,10 @@
 title: "Projeto 10/10 – Aplicação + PostgreSQL HA com Patroni, Failover Automático, CI/CD, Monitoramento e Backup"
 date: 2025-11-24T08:54:39-03:00
 draft: true
-categories: ["PostgreSQL", "Replicação", "Scripts & Automação"]
-tags: ["Postgre SQL", "Projetos"]
+categories: ["PostgreSQL", "Replication", "Scripts & Automation"]
+series: ["PostgreSQL Labs"]
+seriesOrder: 10
+tags: ["PostgreSQL"]
 cover:
   image: "projeto10.png"
 ---

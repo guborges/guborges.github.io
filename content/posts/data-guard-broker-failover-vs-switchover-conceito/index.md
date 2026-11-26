@@ -2,7 +2,9 @@
 title: "Data Guard Broker: entendendo Failover vs Switchover"
 date: 2025-12-23T17:32:23-03:00
 draft: false
-categories: ["Data Guard", "Oracle DBA"]
+categories: ["Data Guard"]
+series: ["Data Guard Broker in Practice"]
+seriesOrder: 1
 tags: ["Data Guard", "Oracle"]
 cover:
   image: "failoveremergency.png"

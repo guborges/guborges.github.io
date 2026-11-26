@@ -2,8 +2,8 @@
 title: "ORACLE – Data Guard Apply Lag Monitor"
 date: 2025-12-29T07:00:00-03:00
 draft: false
-categories: ["Data Guard", "Oracle DBA", "Scripts & Automação"]
-tags: ["Oracle", "Script Oracle"]
+categories: ["Data Guard", "Scripts & Automation"]
+tags: ["Oracle", "Scripts"]
 cover:
   image: "dglag.png"
 ---

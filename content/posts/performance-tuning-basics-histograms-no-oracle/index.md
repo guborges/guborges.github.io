@@ -2,7 +2,7 @@
 title: "Performance Tuning Basics : Histograms no Oracle"
 date: 2025-12-01T07:00:00-03:00
 draft: false
-categories: ["Oracle DBA", "Performance & Tuning"]
+categories: ["Performance & Tuning"]
 tags: ["Oracle"]
 cover:
   image: "histograms.png"
