@@ -1,7 +1,7 @@
 ---
 title: "Projeto 9/10 – Arquitetura Completa com HA, Backup, Monitoramento e Automação"
 date: 2025-11-22T12:58:02-03:00
-draft: true
+draft: false
 categories: ["Linux & Infra", "PostgreSQL", "Scripts & Automation"]
 series: ["PostgreSQL Labs"]
 seriesOrder: 9
