@@ -1,9 +1,8 @@
 {{- /* Override of PaperMod home_info: bio, calls to action and topic chips built from real categories. */ -}}
 {{- with site.Params.homeInfoParams }}
 <article class="first-entry home-info">
-    <header class="entry-header">
-        <h1>{{ .Title | markdownify }}</h1>
-    </header>
+    {{- /* no visible heading: the name is already in the site header; keep one h1 for screen readers and SEO */}}
+    <h1 class="visually-hidden">{{ site.Title }}</h1>
     <div class="entry-content md-content">
         {{ $opts := dict "display" "block" }}
         {{ .Content | $.Page.RenderString $opts }}
