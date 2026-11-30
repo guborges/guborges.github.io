@@ -3,11 +3,16 @@
     --main-width: 840px;
 }
 
+/* header (logo + menu) uses the same width as the content below it, so both edges line up */
+.header-nav {
+    max-width: calc(var(--main-width) + var(--gap) * 2);
+}
+
 /* ===== Home: hero (último post) + grid de 4 cards ===== */
 
 /* alarga só a home (header + conteúdo) — artigos continuam estreitos p/ leitura */
 body.list .main:has(.post-entry),
-body.list:has(.post-entry) header .nav {
+body.list:has(.post-entry) .header-nav {
     max-width: 1240px;
 }
 

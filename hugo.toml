@@ -41,7 +41,7 @@ capitalizeListTitles = false
   hideAuthor = true
 
   [params.homeInfoParams]
-    Title = "Gustavo Borges"
+    Title = "Notes from running Oracle in production"
     Content = "Oracle DBA and Oracle ACE Associate. I write about running mission-critical Oracle databases: Exadata, RAC, Data Guard, RMAN, ASM and performance tuning, plus PostgreSQL and MySQL labs and what AI agents change for DBAs."
 
   # used by the home intro and the About page
